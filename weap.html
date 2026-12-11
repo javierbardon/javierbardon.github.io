@@ -248,7 +248,7 @@ function tab(t){
 m.querySelectorAll('.im-tabs button').forEach(function(b){b.addEventListener('click',function(){tab(b.dataset.tab)})});
 })();
 (function(){
-var URL_WEB='https://javierbardon.github.io/';
+var URL_WEB='https://javierbardon.github.io/weap.html';
 var MSG='Hay secretos que nunca debieron salir a la luz.\n\nWeapTic. El arma invisible, el thriller tecnológico de Javier Bardón. Una gran idea de regalo:\n'+URL_WEB;
 document.querySelectorAll('.js-share').forEach(function(b){b.addEventListener('click',function(){var q='text='+encodeURIComponent(MSG);var mob=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);if(mob){location.href='whatsapp://send?'+q}else{var u='https://web.whatsapp.com/send?'+q;var w=window.open(u,'_blank');if(!w)location.href=u}})});
 var bar=document.getElementById('buybar');if(!bar||!('IntersectionObserver' in window))return;
